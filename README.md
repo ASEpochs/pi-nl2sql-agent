@@ -4,6 +4,8 @@
 
 ### An observable, evaluation-aware natural-language-to-SQL research prototype
 
+[简体中文](README_ZH.md) · [System screenshot](docs/images/system-overview.png)
+
 **Pi Coding Agent · Skills and Tools · Read-only SQLite · BIRD EX evaluation**
 
 [![Node.js](https://img.shields.io/badge/Node.js-24%2B-43853d?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
@@ -11,6 +13,10 @@
 [![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 
 </div>
+
+![Pi-NL2SQL-Agent local workspace](docs/images/system-overview.png)
+
+*Local interface using a synthetic SQLite example. No model request or benchmark result is shown.*
 
 ## Overview
 

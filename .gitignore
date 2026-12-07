@@ -8,6 +8,11 @@ node_modules/
 .web-dev.pid
 web/dist/
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.local
+.envrc
 
 # Downloaded benchmark data, benchmark case packs, predictions, traces, and reports
 benchmarks/bird/data/
