@@ -1,0 +1,19 @@
+{
+  "note": "Documentation only. Runtime uses configs/models.json; provider and default model follow the one active .env key.",
+  "defaultForAokapi": {
+    "provider": "aokapi",
+    "baseUrl": "https://aokapi.com/v1",
+    "modelId": "deepseek-v4.1-flash",
+    "thinkingLevel": "off",
+    "samplingParams": { "thinking": { "type": "disabled" }, "temperature": 0 }
+  },
+  "defaultForSiliconflow": {
+    "provider": "siliconflow",
+    "baseUrl": "https://api.siliconflow.cn/v1",
+    "modelId": "Qwen/Qwen3.5-35B-A3B",
+    "thinkingLevel": "off",
+    "samplingParams": { "enable_thinking": false, "temperature": 0 }
+  },
+  "projectLimits": { "maxTokens": 1200, "contextWindow": 65536 },
+  "limitsNote": "Project limits, not independently verified vendor capabilities. Cost fields in models.json are placeholders, not prices."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "pi-nl2sql-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Pi SDK research prototype for Skills and Tools enhanced NL2SQL on BIRD.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:model": "tsx scripts/test-model.ts",
+    "check:provider": "tsx scripts/check-provider.ts",
+    "analyze:prompts": "tsx scripts/analyze-prompts.ts",
+    "test:agent": "tsx scripts/test-agent.ts",
+    "benchmark:smoke": "tsx scripts/run-benchmark.ts --mode smoke",
+    "benchmark": "tsx scripts/run-benchmark.ts --mode full",
+    "report": "tsx scripts/generate-report.ts",
+    "prepare:bird": "tsx benchmarks/bird/loader/prepare-mini-dev.ts",
+    "web:server": "tsx web/server.ts",
+    "web:dev": "vite --config web/vite.config.js",
+    "web:build": "vite build --config web/vite.config.js",
+    "dev": "concurrently -k \"pnpm web:server\" \"pnpm web:dev\""
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.3.0",
+    "@earendil-works/pi-coding-agent": "1.3.0",
+    "dotenv": "16.6.1",
+    "node-sql-parser": "5.3.8",
+    "zod": "3.24.4",
+    "@vitejs/plugin-vue": "5.2.4",
+    "vite": "6.3.5",
+    "vue": "3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "24.5.2",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2",
+    "concurrently": "9.1.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

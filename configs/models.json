@@ -1,0 +1,165 @@
+{
+  "providers": {
+    "siliconflow": {
+      "name": "SiliconFlow",
+      "baseUrl": "https://api.siliconflow.cn/v1",
+      "api": "openai-completions",
+      "apiKey": "$SILICONFLOW_API_KEY",
+      "models": [
+        {
+          "id": "Qwen/Qwen3.5-35B-A3B",
+          "name": "Qwen3.5-35B-A3B (Thinking Off)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "enable_thinking": false,
+            "temperature": 0
+          }
+        },
+        {
+          "id": "Qwen/Qwen3.5-27B",
+          "name": "Qwen3.5-27B (Thinking Off)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "enable_thinking": false,
+            "temperature": 0
+          }
+        },
+        {
+          "id": "Qwen/Qwen3.5-9B",
+          "name": "Qwen3.5-9B (Thinking Off)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "enable_thinking": false,
+            "temperature": 0
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V3.2",
+          "name": "DeepSeek-V3.2",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "enable_thinking": false,
+            "temperature": 0
+          }
+        },
+        {
+          "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+          "name": "Qwen3-30B-A3B-Instruct-2507",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "enable_thinking": false,
+            "temperature": 0
+          }
+        },
+        {
+          "id": "Qwen/Qwen2.5-32B-Instruct",
+          "name": "Qwen2.5-32B-Instruct",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 32768,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "temperature": 0
+          }
+        }
+      ]
+    },
+    "aokapi": {
+      "name": "AOKAPI",
+      "baseUrl": "https://aokapi.com/v1",
+      "api": "openai-completions",
+      "apiKey": "$AOKAPI_API_KEY",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash (Thinking Off)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 1200,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsDeveloperRole": false
+          },
+          "samplingParams": {
+            "thinking": {
+              "type": "disabled"
+            },
+            "temperature": 0
+          }
+        }
+      ]
+    }
+  }
+}

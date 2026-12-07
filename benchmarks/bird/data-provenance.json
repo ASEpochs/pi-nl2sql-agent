@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-21T17:06:24.428Z",
+  "recordedAfterExperiment": true,
+  "dataset": "BIRD Mini-Dev original 500 SQLite SELECT cases",
+  "interpretation": "The revision fields in the preserved selection/experiment artifacts identify the official code/documentation Git snapshot. Independently downloaded question and database bytes are identified by SHA-256 below. No predictions or experimental results were changed to add this metadata.",
+  "codeRepository": {
+    "url": "https://github.com/bird-bench/mini_dev",
+    "revision": "abd11b6db92a1c9f809b32f7564c7c71b34d67f0",
+    "revisionScope": "code-and-documentation-only"
+  },
+  "questionData": {
+    "sourceUrl": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/main/data/mini_dev_sqlite-00000-of-00001.json?download=true",
+    "repository": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+    "requestedRevision": "main",
+    "resolvedImmutableRevision": null,
+    "revisionNote": "The exact resolved Hugging Face commit and response ETag were not retained in the download evidence. The local SHA-256 identifies the evaluated question content; the main URL may change.",
+    "questionCount": 500,
+    "difficultyField": "difficulty",
+    "localArtifact": {
+      "path": "benchmarks/bird/data/mini_dev/mini_dev_sqlite.json",
+      "bytes": 278513,
+      "sha256": "88ceb0710163cae46a256ecea8f0a8c98286599530b60587fda5c3cfe57d45d2"
+    },
+    "localAlias": {
+      "path": "benchmarks/bird/data/mini_dev/mini_dev.json",
+      "bytes": 278513,
+      "sha256": "88ceb0710163cae46a256ecea8f0a8c98286599530b60587fda5c3cfe57d45d2"
+    },
+    "downloadCommandRecordedAt": "2026-10-21T15:21:44Z",
+    "gitBlobOid": "f1ee766b3e438395cd3f8282adc10d483f6d91de",
+    "gitBlobVerification": "Matches the blob OID recorded in the Hugging Face tree response during data acquisition; the local question file bytes were not reformatted."
+  },
+  "databaseData": {
+    "sourceUrl": "https://drive.usercontent.google.com/download?id=13VLWIwpw5E3d5DUkMvzw7hvHE67a4XkG&export=download&confirm=t",
+    "localArchiveName": "minidev_0703.zip",
+    "archive": {
+      "path": "benchmarks/bird/data/mini_dev/minidev_0703.zip",
+      "bytes": 799944582,
+      "sha256": "aeb211c0e39010bbdae3838bb5e8bd27dc446ed77495b1709f85ccc9bf67f2be"
+    },
+    "selectedDatabases": [
+      {
+        "dbId": "card_games",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/card_games/card_games.sqlite",
+        "bytes": 261820416,
+        "sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/card_games/card_games.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "debit_card_specializing",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/debit_card_specializing/debit_card_specializing.sqlite",
+        "bytes": 34635776,
+        "sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/debit_card_specializing/debit_card_specializing.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "european_football_2",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/european_football_2/european_football_2.sqlite",
+        "bytes": 597754880,
+        "sha256": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/european_football_2/european_football_2.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "financial",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/financial/financial.sqlite",
+        "bytes": 71294976,
+        "sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/financial/financial.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "formula_1",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/formula_1/formula_1.sqlite",
+        "bytes": 22360064,
+        "sha256": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/formula_1/formula_1.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "student_club",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/student_club/student_club.sqlite",
+        "bytes": 2641920,
+        "sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/student_club/student_club.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "superhero",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/superhero/superhero.sqlite",
+        "bytes": 237568,
+        "sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/superhero/superhero.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "thrombosis_prediction",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/thrombosis_prediction/thrombosis_prediction.sqlite",
+        "bytes": 7327744,
+        "sha256": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/thrombosis_prediction/thrombosis_prediction.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      },
+      {
+        "dbId": "toxicology",
+        "path": "benchmarks/bird/data/mini_dev/dev_databases/toxicology/toxicology.sqlite",
+        "bytes": 2678784,
+        "sha256": "35ef27ae6bdfda530e125ed369666ac0abb8bc8c0bcc0ad09407f547ecb61a93",
+        "archiveEntry": "minidev/MINIDEV/dev_databases/toxicology/toxicology.sqlite",
+        "matchingArchiveIds": [
+          "google-drive",
+          "official-oss"
+        ]
+      }
+    ],
+    "canonicalDownloadPage": "https://drive.google.com/file/d/13VLWIwpw5E3d5DUkMvzw7hvHE67a4XkG/view",
+    "downloadCommandsRecordedAt": [
+      "2026-10-21T15:23:44Z",
+      "2026-10-21T15:24:39Z"
+    ],
+    "archiveSourceScope": "This source URL identifies the retained minidev_0703.zip only. Some databases were first extracted from the separate official OSS archive; per-file content matching is recorded separately.",
+    "archives": [
+      {
+        "id": "google-drive",
+        "sourceUrl": "https://drive.usercontent.google.com/download?id=13VLWIwpw5E3d5DUkMvzw7hvHE67a4XkG&export=download&confirm=t",
+        "canonicalDownloadPage": "https://drive.google.com/file/d/13VLWIwpw5E3d5DUkMvzw7hvHE67a4XkG/view",
+        "path": "benchmarks/bird/data/mini_dev/minidev_0703.zip",
+        "bytes": 799944582,
+        "sha256": "aeb211c0e39010bbdae3838bb5e8bd27dc446ed77495b1709f85ccc9bf67f2be"
+      },
+      {
+        "id": "official-oss",
+        "sourceUrl": "https://bird-bench.oss-cn-beijing.aliyuncs.com/minidev.zip",
+        "localPathAtVerification": "C:/Temp/minidev.zip",
+        "bytes": 800943648,
+        "sha256": "cc48ba16838204e4e214512030cb572eeb5f7bcdd999bae4b9b6ff12ec13b92f",
+        "downloadCommandRecordedAt": "2026-10-21T15:20:56Z"
+      }
+    ],
+    "contentVerification": {
+      "verifiedAt": "2026-10-21T17:08:29.647Z",
+      "method": "Read-only streaming SHA-256 of each selected SQLite ZIP entry in both local archives; compared to the local evaluated database file hash. No extraction, SQL execution, download or model API call.",
+      "matchingDatabases": 9,
+      "totalSelectedDatabases": 9,
+      "conclusion": "The two archive files have different byte hashes, but all nine selected SQLite database files are byte-identical in both archives and match the evaluated local files."
+    }
+  },
+  "sourceEvidence": "Actual question and archive download URLs were recovered from local session command records during final review. The retained minidev_0703.zip came from Google Drive. A separate official OSS minidev.zip was downloaded to C:/Temp/minidev.zip. File content hashes identify the evaluated bytes. No download or model API was repeated.",
+  "hashEvidence": {
+    "file": "results/validation/data-file-hashes.json",
+    "recordedAt": "2026-10-21T17:03:50.299Z",
+    "scope": "Local read-only SHA-256 of the exact question files, downloaded archive, and nine selected SQLite databases. The Git revision identifies code/docs only."
+  },
+  "selection": {
+    "file": "benchmarks/bird/selected_cases.json",
+    "seed": 2026,
+    "moderate": 8,
+    "challenging": 8
+  },
+  "reproduction": "Obtain the recorded question content and an identified database archive, verify SHA-256, and compare the nine selected SQLite hashes after extraction. Both archived packages contain byte-identical selected databases. The question content was independently downloaded from Hugging Face. A code checkout alone does not pin these data. Project file paths are relative to the project root; the external OSS archive verification location is explicitly absolute."
+}

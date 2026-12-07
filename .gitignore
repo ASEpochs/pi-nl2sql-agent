@@ -1,0 +1,24 @@
+# Dependencies and local runtime state
+node_modules/
+.env
+.env.*
+!.env.example
+.pi/
+*.log
+.web-dev.pid
+web/dist/
+.vscode/
+
+# Downloaded benchmark data, benchmark case packs, predictions, traces, and reports
+benchmarks/bird/data/
+benchmarks/bird/*cases*.json
+results/
+
+# Local-only historical notes and empty scratch files
+README.history-before-flash.md
+test.py
+
+# Local research presentations and generated summary
+BIRD_Agent_Research_Report_25min.md
+docs/武汉大学汇报稿-20分钟.md
+configs/models-store.json

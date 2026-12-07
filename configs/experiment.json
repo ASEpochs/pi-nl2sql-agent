@@ -1,0 +1,25 @@
+{
+  "dataset": {
+    "name": "BIRD Mini-Dev",
+    "source": "https://github.com/bird-bench/mini_dev",
+    "version": "Original 500 SQLite SELECT cases; exact data file hashes in benchmarks/bird/data-provenance.json; code/docs commit in selected_cases.json",
+    "provenance": "benchmarks/bird/data-provenance.json",
+    "seed": 2026,
+    "databaseDialect": "sqlite"
+  },
+  "selection": {
+    "moderate": 8,
+    "challenging": 8,
+    "smokePerDifficulty": 2
+  },
+  "limits": {
+    "maxModelRequestsPerCase": 4,
+    "modelRequestTimeoutMs": 60000,
+    "caseTimeoutMs": 120000,
+    "maxToolCallsPerCase": 5,
+    "maxRepairRounds": 2,
+    "queryTimeoutMs": 5000,
+    "maxResultRows": 5,
+    "maxToolChars": 2500
+  }
+}
