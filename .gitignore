@@ -13,6 +13,7 @@ web/dist/
 Thumbs.db
 *.local
 .envrc
+/1启动说明.md
 
 # Downloaded benchmark data, benchmark case packs, predictions, traces, and reports
 benchmarks/bird/data/
